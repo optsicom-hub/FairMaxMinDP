@@ -1,9 +1,9 @@
 # Advanced probabilistic tabu search for the fair max-min diversity problem
 
-**Marc Benito Marimón, Rafael Martí, Anna Martínez-Gavara**
+**He Zheng (a), Anna Martínez-Gavara (a), Rafael Martí (a), Fred Glover (b) **
 
-a. Department of Statistics and Operations Research, University of València, Dr. Moliner 50, Valencia, 46100, Spain
-b. Entanglement, Inc., Boulder, CO 80305, USA
+(a) Department of Statistics and Operations Research, University of València, Dr. Moliner 50, Valencia, 46100, Spain
+(b) Entanglement, Inc., Boulder, CO 80305, USA
 
 ## Abstract
 The concept of fairness in optimization models has opened up a wide range of practical applications, ranging from the equitable access to services in location, to team formation problems in human resources. Recently, the concept of fairness has found applications in the important area of maximizing diversity, giving rise to the Fair Max-Min Diversity (FMMD) problem which incorporates group fairness constraints. In this paper, we target this novel variant of the well-known Max-Min Diversity Problem (MMDP) that constitutes a challenge for today’s solvers.
