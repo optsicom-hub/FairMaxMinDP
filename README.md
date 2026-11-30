@@ -1,6 +1,6 @@
 # Advanced probabilistic tabu search for the fair max-min diversity problem
 
-** He Zheng(a), Anna Martínez-Gavara(a), Rafael Martí(a), Fred Glover(b) **
+**He Zheng, Anna Martínez-Gavara, Rafael Martí, Fred Glover**
 
 (a) Department of Statistics and Operations Research, University of València, Dr. Moliner 50, Valencia, 46100, Spain
 (b) Entanglement, Inc., Boulder, CO 80305, USA
